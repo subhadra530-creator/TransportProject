@@ -8,5 +8,7 @@ public class air {
 	public void helicapter() {
 		System.out.println("helicapter");
 	}
-
+  public void airindia() {
+	  System.out.println("subbu");
+  }
 }
